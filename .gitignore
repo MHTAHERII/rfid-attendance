@@ -1,0 +1,25 @@
+﻿# محیط مجازی
+venv/
+.venv/
+env/
+
+# متغیرهای محیطی (اطلاعات حساس)
+.env
+
+# دیتابیس
+*.db
+*.sqlite3
+
+# فایل‌های پایتون
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# فایل‌های IDE
+.idea/
+.vscode/
+
+# فایل‌های سیستمی ویندوز
+Thumbs.db
+desktop.ini
